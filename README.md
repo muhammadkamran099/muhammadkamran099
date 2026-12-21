@@ -1,19 +1,14 @@
 <h1 align="center">Hi 👋, I'm Muhammad Kamran</h1>
-<h3 align="center">A passionate BSCS student and aspiring Full Stack Developer from Pakistan 🚀</h3>
+<h3 align="center">A passionate BSCS student and aspiring Full Stack Developer from Pakistan </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=muhammadkamran099&label=Profile%20views&color=0e75b6&style=flat" alt="muhammadkamran099" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=muhammadkamran099" alt="muhammadkamran099" /></a> </p>
 
-- 🌱 I’m currently learning **Python | Django | FastAPI | React | JavaScript | MySQL | Git & GitHub | AI/ML | Machine Learning | DSA**
-
-- 👨‍💻 All of my projects are available at [https://github.com/muhammadkamran099?tab=repositories](https://github.com/muhammadkamran099?tab=repositories)
-
 - 📫 How to reach me **muhammadkamran2071@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://dev.to/dev.muhammadkamran99" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="dev.muhammadkamran99" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/muhammad-kamran-dev990" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muhammad-kamran-dev990" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/muhammadkamran0099" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="muhammadkamran0099" height="30" width="40" /></a>
 <a href="https://www.topcoder.com/members/42" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="42" height="30" width="40" /></a>
