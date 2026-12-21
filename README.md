@@ -11,7 +11,6 @@
 <p align="left">
 <a href="https://linkedin.com/in/muhammad-kamran-dev990" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muhammad-kamran-dev990" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/muhammadkamran0099" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="muhammadkamran0099" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/42" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="42" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
