@@ -1,23 +1,111 @@
-<h1 align="center">Hi 👋, I'm Muhammad Kamran</h1>
-<h3 align="center">A passionate BSCS student and aspiring Full Stack Developer from Pakistan</h3>
+# 👋 Hi, I'm Muhammad Kamran
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=muhammadkamran099&label=Profile%20views&color=0e75b6&style=flat" alt="muhammadkamran099" /> </p>
+\<p align="center">
+&#x20; \<img src="assets/github-banner.png" width="100%" alt="Muhammad Kamran - Aspiring Software Engineer" />
+\</p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=muhammadkamran099" alt="muhammadkamran099" /></a> </p>
+\<h3 align="center">
+&#x20; Aspiring Software Engineer | Full Stack Developer | AI/ML Enthusiast
+\</h3>
 
-- 📫 How to reach me **muhammadkamran2071@gmail.com**
+\<p align="center">
+&#x20; \<a href="[https://github.com/muhammadkamran099](https://github.com/muhammadkamran099)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-muhammadkamran099-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-muhammadkamran099-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/muhammad-kamran-dev990](https://linkedin.com/in/muhammad-kamran-dev990)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:muhammadkamran2071\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/muhammad-kamran-dev990" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muhammad-kamran-dev990" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/muhammadkamran0099" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="muhammadkamran0099" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
+## 🚀 About Me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=muhammadkamran099&show_icons=true&locale=en&layout=compact" alt="muhammadkamran099" /></p>
+- 🎓 BSCS Student from Lahore, Pakistan.
+- 💻 Interested in Software Engineering and Full Stack Development.
+- 🐍 Learning Python, Django, React and modern web technologies.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🧠 Improving my problem-solving skills through Data Structures and Algorithms.
+- 🔨 Building projects to improve my development skills.
+- 📫 Reach me at [**muhammadkamran2071@gmail.com**](mailto\:muhammadkamran2071@gmail.com)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=muhammadkamran099&show_icons=true&locale=en" alt="muhammadkamran099" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadkamran099&" alt="muhammadkamran099" /></p>
+## 🛠️ Languages and Technologies
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,django,flask,react,js,html,css,bootstrap,mysql,postgres,sqlite,git,github,figma,vscode&perline=8](https://skillicons.dev/icons?i=python,django,flask,react,js,html,css,bootstrap,mysql,postgres,sqlite,git,github,figma,vscode\&perline=8)" />
+\</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=muhammadkamran099&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=muhammadkamran099\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadkamran099&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadkamran099\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=muhammadkamran099&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=muhammadkamran099\&theme=tokyonight\&hide_border=true)" width="75%" />
+\</p>
+
+---
+
+## 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=muhammadkamran099&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=muhammadkamran099\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+\</p>
+
+---
+
+## ⭐ GitHub Highlights
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Public%20Repositories-Live%20Count-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Public%20Repositories-Live%20Count-181717?style=for-the-badge\&logo=github)" />
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=muhammadkamran099&theme=tokyonight&no-frame=true&row=1&column=4](https://github-profile-trophy.vercel.app/?username=muhammadkamran099\&theme=tokyonight\&no-frame=true\&row=1\&column=4)" />
+\</p>
+
+---
+
+## 💻 Featured Projects
+
+### 1. 📚 Learning Log
+
+A Django-based web application where users can create topics and save their learning notes.
+
+**Technologies:** Python, Django, HTML, CSS, Bootstrap, SQLite.
+
+### 2. 🎟️ Event Registration System
+
+A web-based application for managing event registrations and participant information.
+
+**Technologies:** Python, Django, HTML, CSS, Bootstrap, SQLite.
+
+### 3. 🩺 Malaria & Dengue Detection
+
+My Final Year Project focuses on identifying and deploying lightweight AI/ML models for malaria and dengue prediction.
+
+**Technologies:** Python, LightGBM, CNN, Machine Learning, Google Colab.
+
+\<p align="center">   \<a href="[https://github.com/muhammadkamran099?tab=repositories](https://github.com/muhammadkamran099?tab=repositories)">     \<img src="[https://img.shields.io/badge/View%20All%20Projects-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20All%20Projects-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=muhammadkamran099&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4](https://github-profile-trophy.vercel.app/?username=muhammadkamran099\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4\&row=2\&column=4)" /> \</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://linkedin.com/in/muhammad-kamran-dev990](https://linkedin.com/in/muhammad-kamran-dev990)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="45" />   \</a>   \&nbsp;   \<a href="[https://github.com/muhammadkamran099](https://github.com/muhammadkamran099)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" />   \</a>   \&nbsp;   \<a href="[https://www.leetcode.com/muhammadkamran0099](https://www.leetcode.com/muhammadkamran0099)">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg)" width="45" />   \</a>   \&nbsp;   \<a href="mailto\:muhammadkamran2071\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="45" />   \</a> \</p>
+
+\<p align="center">   \<b>Thanks for visiting my profile! 😊\</b>   \<br />   \<i>Keep Learning. Keep Building. Keep Growing.\</i> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=muhammadkamran099&label=Profile%20Views&color=blueviolet&style=flat-square](https://komarev.com/ghpvc/?username=muhammadkamran099\&label=Profile%20Views\&color=blueviolet\&style=flat-square)" /> \</p>
