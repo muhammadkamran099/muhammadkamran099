@@ -52,9 +52,9 @@
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=muhammadkamran099&theme=tokyonight&hide_border=true&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false&cache_seconds=86400"
+    src="https://streak-stats.demolab.com?user=muhammadkamran099&theme=tokyonight&hide_border=true&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false"
     width="100%"
-    alt="Total Contributions, Current Streak and Longest Streak"
+    alt="GitHub Total Contributions, Current Streak and Longest Streak"
   />
 </p>
 
